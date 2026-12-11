@@ -1,0 +1,47 @@
+CABLE-MACHINE ELBOW BRACE: FINAL STLs (v4.3)
+All files are already oriented for printing. Print them exactly as loaded. No supports.
+
+------------------------------------------------------------
+1) elbow_pad_shell_PETG.stl
+------------------------------------------------------------
+Material:      PETG
+Size:          115.2 x 35.1 x 108.0 mm (W x D x H)
+Orientation:   as loaded (upright, elbow end down)
+Supports:      none
+Walls:         4
+Infill:        40% gyroid
+Layer height:  0.2 mm
+Brim:          5 mm
+
+------------------------------------------------------------
+2) elbow_pad_cushion_TPU_soft.stl
+------------------------------------------------------------
+Material:      TPU 95A
+Size:          68.8 x 99.9 x 12.0 mm (W x L x H)
+Orientation:   as loaded (flat, smooth side down)
+Supports:      none
+Walls:         2
+Bottom layers: 6
+Infill:        any (15% is fine)
+Layer height:  0.2 mm
+Speed:         slow, 20-30 mm/s
+Fitting:       bend it into the shell's curve, walls facing out, then glue it in
+
+------------------------------------------------------------
+3) bar_contact_pad_TPU.stl
+------------------------------------------------------------
+Material:      TPU 95A
+Size:          47.4 x 79.4 x 8.0 mm (W x L x H)
+Orientation:   as loaded (flat side down, groove up)
+Supports:      none
+Infill:        100% (must be solid)
+Layer height:  0.2 mm
+Speed:         slow, 20-30 mm/s
+
+------------------------------------------------------------
+ASSEMBLY
+------------------------------------------------------------
+Glue:   DAP Weldwood Original Contact Cement (thin coat on both surfaces,
+        wait until tacky, about 15 min, then press). Scuff and wipe with
+        isopropyl alcohol first.
+Strap:  one 2 in hook-and-loop strap, about 55-60 cm long.

@@ -11,6 +11,10 @@ Project page: https://lucakane246.github.io/#elbow-brace
 | **Modeling** | Modeled in SOLIDWORKS, formatted to STL for printing |
 | **Materials** | PETG shell, TPU 95A cushion and bar pad, Modified Wrist-Wrap, Velcro tape |
 
+## Print files
+
+Print-ready STLs for the shell, cushion and bar pad are in [`stl/`](stl/), with print settings and assembly notes in [`stl/PRINT_SPECS.txt`](stl/PRINT_SPECS.txt).
+
 ## Problem and requirements
 
 **Purpose:** No gym attachments currently on the market stabilize the arm for both elbow extension and elbow flexion. These two movements are often done in tandem during a workout, 'super-setting'. Cable curls and pushdowns isolate the arms best when the upper arm stays still, but a cable tower gives the elbow nothing to brace against, so it drifts and the shoulder takes over part of the work. The goal was to create a piece of equipment that allows the cable tower to work as a stabilizer for the arm.
