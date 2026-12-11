@@ -13,7 +13,7 @@ Project page: https://lucakane246.github.io/#elbow-brace
 
 ## Print files
 
-Print-ready STLs for the shell, cushion and bar pad are in [`stl/`](stl/), with print settings and assembly notes in [`stl/PRINT_SPECS.txt`](stl/PRINT_SPECS.txt).
+Print-ready STLs for the shell, cushion and bar pad are in [`stl/`](stl/), with print settings and assembly notes in [`stl/PRINT_SPECS.txt`](stl/PRINT_SPECS.txt). The SOLIDWORKS assembly is in [`cad/`](cad/).
 
 ## Problem and requirements
 
@@ -67,6 +67,28 @@ Each iteration came from direct feedback on how the brace would actually be used
 *v4.2: wavy-wall cushion, soft at any infill. The ribbed bar pad at right was later replaced by a solid one.*
 
 ## Final design
+
+### CAD assembly
+
+The SOLIDWORKS assembly is in [`cad/Elbow_Brace_Assembly.SLDASM`](cad/Elbow_Brace_Assembly.SLDASM).
+
+![Assembly, front view](images/elbow-cad-assembly-front.jpg)
+
+*Assembly, front view: PETG shell with the TPU bar pad in its pocket and the two strap tabs.*
+
+![Assembly, side view](images/elbow-cad-assembly-side.jpg)
+
+*Assembly, side view: TPU cushion on the arm side, shell in the middle, bar pad on the back.*
+
+![Exploded view](images/elbow-cad-exploded-1.jpg)
+
+*Exploded view: wavy-wall TPU cushion, PETG shell and solid TPU bar pad.*
+
+![Exploded side view](images/elbow-cad-exploded-2.jpg)
+
+*Exploded side view showing the cushion bent to the shell's 30° saddle curve.*
+
+### Printed parts
 
 ![Printed parts, disassembled (front)](images/elbow-parts-front.jpg)
 
