@@ -13,7 +13,7 @@ Project page: https://lucakane246.github.io/#elbow-brace
 
 ## Print files
 
-Print-ready STLs for the shell, cushion and bar pad are in [`stl/`](stl/), with print settings and assembly notes in [`stl/PRINT_SPECS.txt`](stl/PRINT_SPECS.txt). The SOLIDWORKS assembly is in [`cad/`](cad/).
+Print-ready STLs for the shell, cushion and bar pad are in [`stl/`](stl/), with print settings and assembly notes in [`stl/PRINT_SPECS.txt`](stl/PRINT_SPECS.txt).
 
 ## Problem and requirements
 
@@ -70,7 +70,7 @@ Each iteration came from direct feedback on how the brace would actually be used
 
 ### CAD assembly
 
-The SOLIDWORKS assembly is in [`cad/Elbow_Brace_Assembly.SLDASM`](cad/Elbow_Brace_Assembly.SLDASM).
+Views of the SOLIDWORKS assembly.
 
 ![Assembly, front view](images/elbow-cad-assembly-front.jpg)
 
