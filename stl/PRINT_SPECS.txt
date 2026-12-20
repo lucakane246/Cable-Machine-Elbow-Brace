@@ -44,4 +44,6 @@ ASSEMBLY
 Glue:   DAP Weldwood Original Contact Cement (thin coat on both surfaces,
         wait until tacky, about 15 min, then press). Scuff and wipe with
         isopropyl alcohol first.
-Strap:  one 2 in hook-and-loop strap, about 55-60 cm long.
+Strap:  18 in wrist wrap, modified: one end sewn around itself through the
+        shell opening; original Velcro replaced with sewn-on Velcro tape.
+        Trimmed to size.

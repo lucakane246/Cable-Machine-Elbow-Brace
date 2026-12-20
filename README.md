@@ -41,6 +41,7 @@ Each iteration came from direct feedback on how the brace would actually be used
 | v4: Compact, one strap | Shallow 30° saddle sized to a 16.25 in flexed arm plus 6 mm, one strap through two tabs | Final concept, compact. |
 | v4.1: Print-ready | 45° chamfers under tabs, rim and pocket; cushion redesigned to print flat and bend into the shell using kerf slots | A curved TPU cushion couldn't print, and the shell had overhangs |
 | v4.2: Soft by geometry | Cushion rebuilt from 0.9 mm wavy walls on a 1.2 mm skin; bar pad stays solid | The first printed cushion came out rock-hard, most likely from high infill, redesigned to ensure soft cushioning for user comfort |
+| v4.3: Final print files | Cushion resized to 68.8 × 99.9 × 12.0 mm and bar pad to 47.4 × 79.4 × 8.0 mm | Final dimensions for the released STLs |
 
 ![v1: post clamp with a tilting pad](images/elbow-v1.jpg)
 
@@ -101,8 +102,8 @@ Views of the SOLIDWORKS assembly.
 | Part | Material | Print size (mm) | Print settings |
 |---|---|---|---|
 | Shell | PETG | 115.2 × 35.1 × 108.0 | Elbow end down, 4 walls, 40% gyroid, 5 mm brim |
-| Cushion | TPU 95A | 66.9 × 95.9 × 12.0 | Flat, skin on the bed, 2 walls; infill doesn't matter. 20–30 mm/s |
-| Bar pad | TPU 95A | 47.4 × 81.3 × 8.0 | Flat, channel up, 100% infill so it stays firm |
+| Cushion | TPU 95A | 68.8 × 99.9 × 12.0 | Flat, skin on the bed, 2 walls; infill doesn't matter. 20–30 mm/s |
+| Bar pad | TPU 95A | 47.4 × 79.4 × 8.0 | Flat, channel up, 100% infill so it stays firm |
 | Strap | 18 in wrist wrap, modified | N/A | Not printed. One end sewn around itself through the shell opening; original Velcro replaced with sewn-on Velcro tape. Trimmed to size. |
 
 ## Engineering decisions
